@@ -1,0 +1,7 @@
+Steps to add security to the application (using JWT)
+----------------------------------------------------
+1. Add necessary dependencies (Spring Security and JWT)
+2. Add password field to user entity (Encrypt the password)
+3. Create four classes, 3 to handle JWT issues and 1 for security configuration
+4. Add a bean of UserDetailsService to handle fetching users by username
+
